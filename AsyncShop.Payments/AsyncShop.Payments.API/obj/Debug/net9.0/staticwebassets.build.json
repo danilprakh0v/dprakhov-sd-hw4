@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "MImsvLf1B4oDF6LYox7/KlZdtXQW+efAFM9wiMIMKJQ=",
+  "Source": "AsyncShop.Services.Payments",
+  "BasePath": "_content/AsyncShop.Services.Payments",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

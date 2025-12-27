@@ -1,0 +1,6 @@
+@AsyncShop.ApiGateway_HostAddress = http://localhost:5002
+
+GET {{AsyncShop.ApiGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

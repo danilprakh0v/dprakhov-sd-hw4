@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsyncShop.Payments.API", "AsyncShop.Payments.API\AsyncShop.Payments.API.csproj", "{B381FE24-0841-4363-8964-0AB57FB74E45}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsyncShop.Payments.Infrastructure", "AsyncShop.Payments.Infrastructure\AsyncShop.Payments.Infrastructure.csproj", "{C481FE24-0841-4363-8964-0AB57FB74E22}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B381FE24-0841-4363-8964-0AB57FB74E45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B381FE24-0841-4363-8964-0AB57FB74E45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B381FE24-0841-4363-8964-0AB57FB74E45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B381FE24-0841-4363-8964-0AB57FB74E45}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C481FE24-0841-4363-8964-0AB57FB74E22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C481FE24-0841-4363-8964-0AB57FB74E22}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C481FE24-0841-4363-8964-0AB57FB74E22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C481FE24-0841-4363-8964-0AB57FB74E22}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

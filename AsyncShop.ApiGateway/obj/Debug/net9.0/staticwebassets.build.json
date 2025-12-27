@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "+RgmfRNmXV5e/ItSN2yaMn+uYNlW/HJn8LCW9fDnLIU=",
+  "Source": "AsyncShop.ApiGateway",
+  "BasePath": "_content/AsyncShop.ApiGateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

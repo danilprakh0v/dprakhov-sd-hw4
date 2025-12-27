@@ -1,0 +1,11 @@
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/bin/Debug/net9.0/AsyncShop.Shared.deps.json
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/bin/Debug/net9.0/AsyncShop.Shared.dll
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/bin/Debug/net9.0/AsyncShop.Shared.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/AsyncShop.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/AsyncShop.Shared.AssemblyInfoInputs.cache
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/AsyncShop.Shared.AssemblyInfo.cs
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/AsyncShop.Shared.csproj.CoreCompileInputs.cache
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/AsyncShop.Shared.dll
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/refint/AsyncShop.Shared.dll
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/AsyncShop.Shared.pdb
+/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/Debug/net9.0/ref/AsyncShop.Shared.dll

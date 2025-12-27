@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "2IXqtjG830w05JR4Q4JbvOQv7AGsrY68nTiv9IEvn4o=",
+  "Source": "AsyncShop.Services.Orders",
+  "BasePath": "_content/AsyncShop.Services.Orders",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/Payments/Payments.Infrastructure/Payments.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Core/AsyncShop.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Core/AsyncShop.Core.csproj",
+        "projectName": "AsyncShop.Core",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Core/AsyncShop.Core.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/AsyncShop.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/AsyncShop.Shared.csproj",
+        "projectName": "AsyncShop.Shared",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/AsyncShop.Shared.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/Payments/Payments.Infrastructure/Payments.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/Payments/Payments.Infrastructure/Payments.Infrastructure.csproj",
+        "projectName": "Payments.Infrastructure",
+        "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/Payments/Payments.Infrastructure/Payments.Infrastructure.csproj",
+        "packagesPath": "/Users/danilprakhov/.nuget/packages/",
+        "outputPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/Payments/Payments.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/danilprakhov/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Core/AsyncShop.Core.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Core/AsyncShop.Core.csproj"
+              },
+              "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/AsyncShop.Shared.csproj": {
+                "projectPath": "/Users/danilprakhov/RiderProjects/SD-HW-AsyncShop-PrakhovDanil/AsyncShop.Shared/AsyncShop.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "MassTransit.RabbitMQ": {
+              "target": "Package",
+              "version": "[8.2.5, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/danilprakhov/.dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
